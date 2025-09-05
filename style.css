@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body Styling */
+body {
+    background-color: #f7f8fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Container */
+.container {
+    width: 100%;
+    max-width: 600px;
+    padding: 20px;
+}
+
+/* Profile Card */
+.profile-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Profile Picture */
+.profile-pic {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #ddd;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    margin-bottom: 15px;
+}
+
+/* Name */
+.name {
+    font-size: 1.8rem;
+    color: #222;
+    margin-bottom: 15px;
+}
+
+/* About Me */
+.about {
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 20px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* Section Styling */
+.section {
+    margin-top: 20px;
+    text-align: left;
+}
+
+/* Section Headings */
+.section h2 {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 10px;
+    border-left: 4px solid #0077b6;
+    padding-left: 8px;
+}
+
+/* List Styling */
+.section ul {
+    list-style: none;
+    padding-left: 10px;
+}
+
+.section ul li {
+    background: #f0f4f8;
+    margin-bottom: 8px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    color: #444;
+    font-size: 0.95rem;
+}
+
+/* Contact Links */
+.contact a {
+    color: #0077b6;
+    text-decoration: none;
+}
+
+.contact a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .profile-card {
+        padding: 15px;
+    }
+
+    .about {
+        font-size: 0.9rem;
+    }
+
+    .profile-pic {
+        width: 80px;
+        height: 80px;
+    }
+}
